@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-Hans"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#191a22"><meta name="robots" content="noindex"><title>初光 · 莲花转盘 | Open Lotus</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;font:15px system-ui,-apple-system,"PingFang SC",sans-serif;background:#181920;color:#f6efdf}
+button{color:inherit;font:inherit;border:0;background:none;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+button:focus-visible{outline:2px solid #ffc389;outline-offset:1px}button:hover{color:white;background:#fff1}button[disabled]{opacity:.44;cursor:default}button:disabled:hover{background:none}
+main{height:100vh;height:100dvh;display:flex;flex-direction:column;max-width:2400px;margin:auto;min-height:460px}
+header,footer,.row,.selector,.tgs,nav{display:flex;align-items:center}
+header{gap:28px;justify-content:space-between;padding:22px 3.5vw;border-bottom:1px solid #fff1;background:#181921}
+.logo{display:flex;align-items:center;gap:14px}.logo svg{width:46px;stroke:#f3c390;stroke-width:1.3;fill:none}.logo small,aside small{font:500 10px/1.5 ui-monospace,monospace;letter-spacing:.23em;color:#e5b88d;display:block}.logo b{font:400 23px/1.4 "Songti SC",STSong,serif;letter-spacing:.05em}
+#stage{position:relative;isolation:isolate;flex:1;min-height:230px;overflow:hidden;background:linear-gradient(#232439 0%,#746174 32%,#dd9372 50%,#9e7367 56%,#422f35 100%)}
+#stage canvas{width:100%;height:100%;position:absolute;inset:0}
+#stage>canvas:first-child{z-index:1;touch-action:none;cursor:grab}
+#stage>canvas:first-child:active{cursor:grabbing}#dust{z-index:2;pointer-events:none}
+aside{position:absolute;top:25px;left:3.5vw;pointer-events:none;z-index:4;text-shadow:0 1px 7px #110e19a0}
+h1{font:normal clamp(20px,2.4vw,33px)/1.45 "Songti SC",STSong,serif;letter-spacing:.035em;margin:2px 0}
+aside small{color:#f2d1a7}
+#hint{position:absolute;left:3.5vw;bottom:18px;pointer-events:none;color:#fff9e9c9;font-size:12px;letter-spacing:.04em;z-index:4}
+#loader{position:absolute;inset:0;background:#1d1c24;display:grid;place-items:center;text-align:center;padding:28px;z-index:6}
+#loader[hidden],#dust[hidden]{display:none}
+.selector{gap:3px;background:#1011188a;border:1px solid #ffedcf23;border-radius:12px;padding:4px}
+.selector button,nav button,#pause,.tgs button{padding:9px 15px;line-height:1.45;border-radius:8px;font-size:14px;color:#d9d5d6}
+.selector button.chosen{background:#eacd9e;color:#28222a;font-weight:600}
+.tgs{gap:14px}.tgs button{display:flex;align-items:center;gap:7px;padding:8px 0}
+.tgs button:hover{background:none;color:#ffdeb1}
+.tgs button:after{content:"";background:radial-gradient(circle at 8px center,#f0ede7 5px,transparent 5.6px),#464754;border-radius:20px;width:29px;height:16px}
+.tgs button.chosen:after{background:radial-gradient(circle at 21px center,#422d20 5px,transparent 5.6px),#ecc393}
+nav{gap:5px;position:absolute;right:3.5vw;bottom:16px;padding:4px;z-index:4;border-radius:12px;background:#181621d9;backdrop-filter:blur(12px)}
+nav button.chosen{background:#ffffff20;color:#ffd595}
+footer{justify-content:space-between;padding:19px 3.5vw 12px;gap:12px;flex-wrap:wrap}
+.row{gap:16px}.row>span{color:#bdb7ba;font-size:13px}
+#pause{border:1px solid #ffffff42;min-width:74px;color:#f3e1c9}
+#foot{margin:0 3.5vw 16px;line-height:1.65;color:#c9c2c1;font-size:13px}
+#foot em{color:#e6b886;font-style:normal;margin-right:13px}
+@media (max-width:1000px){#hint{display:none}.selector button,nav button,.tgs button,#pause{font-size:13px;padding:8px 10px}.tgs{gap:6px}header{gap:12px}.row{gap:6px}.row>span{display:none}nav{right:50%;transform:translateX(50%);max-width:97%;overflow:auto}}
+@media (max-width:720px){
+main{min-height:605px}.logo svg{width:33px}.logo small{font-size:9px}.logo b{font-size:18px}.logo{gap:10px}header{padding:12px 15px 8px;display:grid;grid-template-columns:1fr auto;gap:7px}header .tgs{grid-column:span 2;justify-content:space-between}
+.tgs button{padding:4px 6px}.selector button,nav button,#pause{padding:8px 10px}.selector button{flex:1}
+nav{width:calc(100% - 24px);gap:0;bottom:10px;overflow-x:auto;justify-content:stretch}nav button{padding:9px 4px;flex:1}
+aside{top:15px;left:16px}aside small{font-size:9px}footer{display:grid;grid-template-columns:1fr auto;gap:8px;padding:10px 12px}footer .row:first-child{grid-column:span 2}
+#pause{min-width:62px;padding:11px 8px}.row .selector{width:100%}#foot{font-size:12px;min-height:3.2em;margin:0 16px max(12px,env(safe-area-inset-bottom))}
+}
+@media(max-height:540px) and (orientation:landscape){main{min-height:355px}.logo b,#foot,.row>span,aside{display:none}header{display:flex;padding:5px 12px}.tgs button{padding:4px}.tgs{gap:5px}footer{display:flex;padding:5px 12px}.selector button,nav button,#pause{padding:5px 8px}#stage{min-height:176px}}
+</style>
+<main>
+<header>
+<a href="blossom.html" class="logo" style="text-decoration:none;color:inherit" aria-label="返回 Blossom"><svg viewBox="0 0 64 44" aria-hidden="true"><path d="M2 26Q32-2 62 26Q32 55 2 26ZM32 39C22 33 17 15 32 3C47 15 42 33 32 39ZM32 39Q13 36 10 13Q26 19 32 39Q38 19 54 13Q51 36 32 39"/></svg><div><small>← BLOSSOM · 05</small><b>初光 · 十一瓣</b></div></a>
+<div class="selector" aria-label="瓣根半径"><button data-count="0">原位</button><button data-count="10">外移 10%</button></div>
+<div class="tgs"><button id="people" role="switch">人物</button><button id="storm" role="switch">沙尘</button><button id="iris" role="switch">眼形光</button></div>
+</header>
+<section id="stage"><canvas id="dust" hidden></canvas>
+<aside><small id="sub">01 / DAWN</small><h1 id="title">面向彼此</h1></aside>
+<nav aria-label="预设机位"><button data-eye="front">入口</button><button data-eye="angle">斜前</button><button data-eye="side">侧面</button><button data-eye="top">俯视</button><button data-eye="deck">转盘</button><button data-eye="inside">坐姿</button></nav>
+<div id="hint">拖动环视　·　滚轮或双指缩放</div>
+<div id="loader">正在展开莲花…</div>
+</section>
+<footer>
+<div class="row"><span>乘坐</span><div class="selector"><button data-pose="pair">双人对坐</button><button data-pose="rest">停稳平躺</button></div></div>
+<div class="row"><span>光与转速</span><div class="selector"><button data-cue="0">静止暖白</button><button data-cue="1">慢转火焰</button><button data-cue="2">快转淡彩</button></div></div>
+<button id="pause">暂停</button>
+</footer>
+<p id="foot" aria-live="polite"></p>
+</main>
+<script type="module" src="assets/blossom/original-QDIE2CFW.js" onerror="document.getElementById('loader').textContent='The viewer could not load. Please refresh this page.'"></script></html>
