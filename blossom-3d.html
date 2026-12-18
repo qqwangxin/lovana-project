@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<link rel="preload" href="assets/blossom/lotus-d6116e38b7.bin" as="fetch" crossorigin><meta name="theme-color" content="#191a22"><title>Explore Blossom in 3D — Lovana Project</title>
+<link rel="preload" href="assets/blossom/lotus-d6116e38b7.bin" as="fetch" crossorigin><meta name="theme-color" content="#0b0c13"><title>Blossom at Night in 3D — Lovana Project</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;font:15px system-ui,-apple-system,"PingFang SC",sans-serif;background:#181920;color:#f6efdf}
 button{color:inherit;font:inherit;border:0;background:none;cursor:pointer;white-space:nowrap;touch-action:manipulation}
@@ -75,6 +75,25 @@ aside{left:16px;top:13px}aside small{font-size:10px}#foot em{margin-right:6px}#f
 @media(max-height:700px) and (orientation:portrait){nav button{padding-block:6px}aside{top:9px}h1{font-size:20px}#foot{font-size:11px;min-height:3em}main{min-height:590px}}
 @media(max-height:540px) and (orientation:landscape){main{height:100dvh;min-height:320px}.logo b{display:block;font-size:18px}.logo small,.logo .flower,aside,#foot{display:none}header,footer{display:flex;gap:5px;padding:5px 10px;flex-wrap:nowrap}#stage{min-height:158px}header .tgs{gap:3px}.tgs button{gap:4px}#lang{padding:3px 6px;min-width:32px;min-height:32px}nav{width:auto;max-width:99%;bottom:4px;padding:3px;gap:1px}nav button,.selector button,.tgs button,#pause{min-height:30px;font-size:12px;padding:5px 6px}#pause{min-width:52px}.home{min-height:38px}footer .row{flex:1}.row:nth-child(2){flex:1.38}.row .selector button{padding-inline:4px}}
 @media(max-height:540px) and (max-width:745px) and (orientation:landscape){.logo b{display:none}.logo .flower{display:block;width:28px}.selector button,.tgs button,nav button,#pause{font-size:11px;padding-inline:4px}.tgs button:after{display:none}.tgs button.chosen{background:#433137;color:#ffd2ab}.home{min-width:33px}.tgs{gap:2px}}
+body,main,header,footer,#stage{background:#0b0c13}
+header{padding-block:10px}#stage:before{background:linear-gradient(180deg,#07081333,transparent 20%,transparent 80%,#0b0b1290)}
+.logo .back-icon{width:19px;flex:none}.selector button.chosen,.tgs button.chosen:after{background:#f2c59c}nav button.chosen{background:#553b30;color:#ffe2be}
+#stage nav{background:#101019d9}nav button{padding-inline:10px}
+.lamps{display:flex;align-items:center;gap:12px;padding:7px 3vw 0}.lamps span{color:#efc799;white-space:nowrap;font-size:13px}
+.lamps .selector{background:#111119cb}.lamps button{font-size:13px;padding:9px 12px}
+footer{padding-block:8px}#foot{margin-bottom:10px}
+@media(min-width:1051px) and (min-height:541px){main{position:relative}.lamps{position:absolute;right:3%;top:94px;z-index:6;padding:0}#hint{bottom:19px}nav button{padding-inline:9px}}
+@media(max-width:1150px){#hint{display:none}}
+@media(max-width:1050px){.lamps{justify-content:center;padding-top:6px}.lamps .selector{flex:1;max-width:524px}.lamps button{flex:1}}
+@media(max-width:850px){header{padding-block:8px 5px}footer,.lamps{padding-inline:12px}nav{max-width:98%}.lamps button{padding:8px 6px}footer{gap:5px;padding-block:5px}#foot{font-size:11px;margin-bottom:6px}nav button{padding-inline:4px}}
+@media(max-width:600px){main{min-height:600px}.lamps{gap:6px}.lamps button{padding:9px 2px;font-size:12px}#stage nav{display:flex;flex-flow:row nowrap;width:calc(100% - 20px);overflow:auto;justify-content:flex-start;scrollbar-width:none}#stage nav button{flex:1 0 auto;padding:10px 6px}.lamps span{font-size:12px}#foot{min-height:2.95em}.row button[data-cue]{padding-inline:4px}#stage:after{display:none}}
+@media(max-width:381px){.lamps button{font-size:11px}.lamps span{font-size:11px}#stage nav button{font-size:11px;padding-inline:5px}header .selector button{padding-inline:4px}.logo small{display:none}.logo b{font-size:16px}#foot{font-size:10.5px}#lang{padding:3px}}
+@media(max-height:540px) and (orientation:landscape){header,footer{padding:4px 9px}#stage nav{padding:3px;gap:0;overflow:auto}.lamps{padding:3px 8px 0;gap:7px}.lamps button,footer .selector button,nav button{font-size:12px;padding:5px 8px}.lamps .selector{max-width:430px}.lamps span{display:none}#stage{min-height:140px}nav button{font-size:11px;padding:5px 6px}main{min-height:342px}}
+@media (min-width:1051px) and (min-height:541px){.lamps{background:#090a11bf;border-radius:12px;padding-left:12px}}
+@media(max-width:600px){#stage nav{gap:0;left:10px;right:10px;box-sizing:border-box}#stage nav button{font-size:11px;padding-inline:3px}}
+@media(max-width:370px){#stage nav button{padding-inline:2px;font-size:10px}}
+@media(max-height:540px) and (orientation:landscape){#stage nav{bottom:0;padding:2px;background:#0e0d12b8}#stage nav button{padding-block:4px}}
+@media(max-width:600px){#stage nav{transform:none;max-width:none}}
 </style>
 <main>
 <header>
@@ -83,11 +102,12 @@ aside{left:16px;top:13px}aside small{font-size:10px}#foot em{margin-right:6px}#f
 <div class="tgs"><button id="people" role="switch">People</button><button id="storm" role="switch">Dust</button><button id="iris" role="switch">Eye glow</button><button id="lang" type="button">中文</button></div>
 </header>
 <section id="stage"><canvas id="dust" hidden></canvas>
-<aside><small id="sub">01 / DAWN</small><h1 id="title">Face to face</h1></aside>
-<nav aria-label="预设机位"><button data-eye="front">Front</button><button data-eye="angle">Angle</button><button data-eye="side">Side</button><button data-eye="top">Above</button><button data-eye="deck">Carousel</button><button data-eye="inside">Seated</button><button data-eye="up">Sky</button><button data-eye="gaze">Petal tips</button></nav>
+<aside><small id="sub">01 / NIGHTFALL</small><h1 id="title">Face to face</h1></aside>
+<nav aria-label="预设机位"><button data-eye="front">Front</button><button data-eye="angle">Angle</button><button data-eye="side">Side</button><button data-eye="back">Back</button><button data-eye="top">Above</button><button data-eye="deck">Carousel</button><button data-eye="inside">Seated</button><button data-eye="up">Sky</button><button data-eye="gaze">Petal tips</button></nav>
 <div id="hint">Drag to orbit · Scroll or pinch to zoom</div>
 <div id="loader" role="status"><svg class="flower" viewBox="0 0 64 44" aria-hidden="true"><path d="M2 26Q32-2 62 26Q32 55 2 26ZM32 39C22 33 17 15 32 3C47 15 42 33 32 39ZM32 39Q13 36 10 13Q26 19 32 39Q38 19 54 13Q51 36 32 39"/></svg><span id="loading">Opening Blossom…</span><progress value="0" max="1" id="meter" aria-label="Model download"></progress><noscript>Enable JavaScript to use the interactive viewer. <a href="blossom.html#design">View still images</a>.</noscript></div>
 </section>
+<div class="lamps"><span id="line-label">Frame light</span><div class="selector" role="group" aria-labelledby="line-label"><button data-line="0">Off</button><button data-line="1">Outline</button><button data-line="2">+ 5 veins</button><button data-line="3">+ 23 veins</button></div></div>
 <footer>
 <div class="row"><span id="seat-label">Seating</span><div class="selector"><button data-pose="pair">Face to face</button><button data-pose="rest">Lie down</button></div></div>
 <div class="row"><span id="light-label">Light & speed</span><div class="selector"><button data-cue="0">Still · Warm</button><button data-cue="1">Slow · Fire</button><button data-cue="2">Fast · Pastel</button></div></div>
@@ -95,5 +115,5 @@ aside{left:16px;top:13px}aside small{font-size:10px}#foot em{margin-right:6px}#f
 </footer>
 <p id="foot" aria-live="polite"></p>
 </main>
-<script type="module" src="assets/blossom/blossom-EQM72XUD.js" onerror="document.getElementById('loader').textContent='The viewer could not load. Please refresh this page.'"></script></html>
+<script type="module" src="assets/blossom/night-a563269a7e83.js" onerror="document.getElementById('loader').textContent='The viewer could not load. Please refresh this page.'"></script></html>
 
