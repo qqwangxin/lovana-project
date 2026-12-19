@@ -94,15 +94,15 @@ footer{padding-block:8px}#foot{margin-bottom:10px}
 @media(max-width:370px){#stage nav button{padding-inline:2px;font-size:10px}}
 @media(max-height:540px) and (orientation:landscape){#stage nav{bottom:0;padding:2px;background:#0e0d12b8}#stage nav button{padding-block:4px}}
 @media(max-width:600px){#stage nav{transform:none;max-width:none}}
-</style>
+@media(min-width:1051px) and (min-height:541px){#photos{top:84px!important}}@media(max-width:382px){header .selector button{font-size:11px;padding-inline:3px}}</style>
 <main>
 <header>
 <a class="logo home" href="blossom.html" aria-label="Back to Blossom"><svg class="back-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l-6 6 6 6M2 10h16"/></svg><svg class="flower" viewBox="0 0 64 44" aria-hidden="true"><path d="M2 26Q32-2 62 26Q32 55 2 26ZM32 39C22 33 17 15 32 3C47 15 42 33 32 39ZM32 39Q13 36 10 13Q26 19 32 39Q38 19 54 13Q51 36 32 39"/></svg><div><small>LOVANA</small><b>Blossom</b></div></a>
-<div class="selector" aria-label="布局"><button data-count="11">11 petals</button><button data-count="10">11 · +10%</button><button data-count="13">13 petals</button></div>
+<div class="selector" aria-label="布局"><button data-count="15">11 · R15</button><button data-count="11">11 petals</button><button data-count="10">11 · +10%</button><button data-count="13">13 petals</button></div>
 <div class="tgs"><button id="people" role="switch">People</button><button id="storm" role="switch">Dust</button><button id="iris" role="switch">Eye glow</button><button id="lang" type="button">中文</button></div>
 </header>
 <section id="stage"><canvas id="dust" hidden></canvas>
-<aside><small id="sub">01 / NIGHTFALL</small><h1 id="title">Face to face</h1></aside>
+<aside><small id="sub">01 / NIGHTFALL</small><h1 id="title">Face to face</h1></aside><a href="blossom-field.html" id="photos" style="position:absolute;right:3%;top:14px;z-index:5;border:1px solid #ffffff42;background:#121019ab;border-radius:22px;padding:9px 12px;color:#ffdab5;font-size:13px;text-decoration:none">Field views ↗</a>
 <nav aria-label="预设机位"><button data-eye="front">Front</button><button data-eye="angle">Angle</button><button data-eye="side">Side</button><button data-eye="back">Back</button><button data-eye="top">Above</button><button data-eye="deck">Carousel</button><button data-eye="inside">Seated</button><button data-eye="up">Sky</button><button data-eye="gaze">Petal tips</button></nav>
 <div id="hint">Drag to orbit · Scroll or pinch to zoom</div>
 <div id="loader" role="status"><svg class="flower" viewBox="0 0 64 44" aria-hidden="true"><path d="M2 26Q32-2 62 26Q32 55 2 26ZM32 39C22 33 17 15 32 3C47 15 42 33 32 39ZM32 39Q13 36 10 13Q26 19 32 39Q38 19 54 13Q51 36 32 39"/></svg><span id="loading">Opening Blossom…</span><progress value="0" max="1" id="meter" aria-label="Model download"></progress><noscript>Enable JavaScript to use the interactive viewer. <a href="blossom.html#design">View still images</a>.</noscript></div>
@@ -115,5 +115,7 @@ footer{padding-block:8px}#foot{margin-bottom:10px}
 </footer>
 <p id="foot" aria-live="polite"></p>
 </main>
-<script type="module" src="assets/blossom/night-a563269a7e83.js" onerror="document.getElementById('loader').textContent='The viewer could not load. Please refresh this page.'"></script></html>
+<script type="module" src="assets/blossom/field-r15.js" onerror="document.getElementById('loader').textContent='The viewer could not load. Please refresh this page.'"></script></html>
+
+
 
