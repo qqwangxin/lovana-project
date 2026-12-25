@@ -8,10 +8,30 @@
   .hero-photo .playa-entry{width:100%;max-width:380px;padding-inline:12px}
 }
 </style>
+<link rel="stylesheet" href="assets/camp/hero.css">
+<script type="module" src="assets/camp/hero.js"></script>
 </head><body class="home-layout"><a class="skip" href="#main">Skip to content</a><header class="movement-header simple-header"><div class="wrap brand-row"><a class="wordmark" href="index.html" aria-label="Lovana Project home"><img class="brand-logo" src="assets/lovana-circle-logo.webp" width="512" height="512" alt="Lovana Project and HealAF circle logo" decoding="async"></a><p class="brand-message">Built together.<br>Shared with love.</p><nav class="primary-nav" aria-label="Main navigation"><a href="about.html">About</a><a href="programs.html">Programs</a><a class="button nav-donate" href="donate.html">Donate</a></nav></div></header><main id="main">
 <section class="home-hero" aria-labelledby="home-title"><figure class="hero-photo">
-        <picture><source type="image/webp" srcset="assets/photos/lovana-community-720.webp 720w, assets/photos/lovana-community-1440.webp 1440w, assets/photos/lovana-community-2048.webp 2048w" sizes="(max-width: 720px) calc(100vw - 40px), (max-width: 1296px) calc(100vw - 96px), 1200px"><img src="assets/photos/lovana-community.jpg" width="1440" height="809" alt="The Lovana community jumps and raises their arms together outside camp at dusk." fetchpriority="high" decoding="async"></source></picture>
-        <figcaption><span>Lovana community &nbsp;·&nbsp; The joy of coming together.</span>
+        <div class="camp-stage" data-camp>
+          <img src="assets/camp/camp.webp" width="1440" height="810" alt="Lovana at 6:15 &amp; E in Black Rock City. A 3D tour of raising the shade, dinner, the Tofu Bar, HealAF, the group portrait, packing up and the last campfire." fetchpriority="high" decoding="async">
+          <div class="camp-layer" aria-hidden="true">
+            <canvas></canvas>
+            <div class="camp-address">6:15 &amp; E</div>
+            <div class="camp-flash"></div>
+            <div class="camp-signature">
+              <div>
+                <svg viewBox="-135 -132 270 138" focusable="false">
+                  <path d="M-125 0H125M-49 0A49 49 0 0 1 49 0M0 -61V-119M-15 -59L-28 -113M15 -59L28 -113M-28 -54L-54 -103M28 -54L54 -103M-40 -46L-75 -86M40 -46L75 -86M-50 -35L-93 -64M50 -35L93 -64M-57 -22L-104 -40M57 -22L104 -40M-61 -7L-110 -13M61 -7L110 -13"/>
+                </svg>
+                <b>LOVANA</b><small>BLACK ROCK CITY</small>
+              </div>
+            </div>
+          </div>
+          <button class="camp-toggle" type="button" aria-label="Play camp animation" hidden>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path class="pause" d="M5 3h5v18H5zM14 3h5v18h-5z"/><path class="play" d="M6 2l16 10L6 22z"/></svg>
+          </button>
+        </div>
+        <figcaption><span>Lovana &nbsp;·&nbsp; 6:15 &amp; E, Black Rock City</span>
           <a class="button small playa-entry" href="playa/">
             <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.7"><path d="M12 2 22 7.5v10L12 23 2 17.5v-10L12 2ZM2 7.5 12 13l10-5.5M12 13v10"/></svg>
             Explore the playa in 3D <span aria-hidden="true">→</span>
